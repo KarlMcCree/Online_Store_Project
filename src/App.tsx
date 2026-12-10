@@ -12,6 +12,7 @@ import Services from "./pages/Services.tsx";
 import About from "./pages/About.tsx";
 import Contact from "./pages/Contact.tsx";
 import Blog from "./pages/Blog.tsx";
+import BlogPost from "./pages/BlogPost.tsx";
 import Dashboard from "./pages/Dashboard.tsx";
 import AdminLayout from "./pages/Admin/index.tsx";
 import AdminRoute from "./components/AdminRoute.tsx";
@@ -23,7 +24,7 @@ import NotFound from "./pages/NotFound.tsx";
 import ProductDetail from "@/pages/ProductDetail";
 import UpdatePassword from "@/pages/UpdatePassword";
 
-// 👇 Import your new pages
+
 import CategoryPage from "@/pages/Services/CategoryPage";
 import SubProductDetails from "@/pages/Services/SubProductDetails";
 
@@ -44,6 +45,7 @@ const App = () => (
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/blog" element={<Blog />} />
+                <Route path="/blog/:slug" element={<BlogPost />} />
                 <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/order-confirmation" element={<OrderConfirmation />} />
                 <Route path="/terms" element={<Terms />} />
